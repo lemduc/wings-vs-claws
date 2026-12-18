@@ -15,4 +15,4 @@
 - **NIST AI Agent Standards Initiative** (launched · Feb 2026; track: agentic) — Early US-government work toward governing autonomous-agent identity and action.
 
 ---
-Source: https://iam.vjsonline.org/standards
+Source: https://iam.lemduc.com/standards

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iam.vjsonline.org/sitemap.xml
+Sitemap: https://iam.lemduc.com/sitemap.xml

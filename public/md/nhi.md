@@ -28,4 +28,4 @@ Agents are a new, especially dangerous NHI class: unlike a static service accoun
    - Answer: Long-lived, sprawling secrets — Long-lived, unrotated, over-scoped secrets dominate NHI risk.
 
 ---
-Source: https://iam.vjsonline.org/learn/nhi · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/nhi · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

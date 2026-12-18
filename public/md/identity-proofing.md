@@ -32,4 +32,4 @@ Agents inherit whatever the proofing step got right or wrong — an agent acting
    - Answer: The issuer’s signature can be verified — ICAO 9303 passive authentication verifies the issuing authority’s signature over the data — printed text can simply be forged.
 
 ---
-Source: https://iam.vjsonline.org/learn/identity-proofing · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/identity-proofing · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

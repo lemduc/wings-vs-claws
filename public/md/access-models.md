@@ -28,4 +28,4 @@ Agents are dynamic and non-deterministic, so standing roles strain. Agentic IAM 
    - Answer: RBAC — RBAC can sprawl into too many narrow roles.
 
 ---
-Source: https://iam.vjsonline.org/learn/access-models · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/access-models · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

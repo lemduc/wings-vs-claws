@@ -50,4 +50,4 @@
 - Maps to: Context scanning + egress control (Era 6 — Agents)
 
 ---
-Source: https://iam.vjsonline.org/cases
+Source: https://iam.lemduc.com/cases

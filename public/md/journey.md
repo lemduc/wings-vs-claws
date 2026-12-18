@@ -43,4 +43,4 @@
 - Open problem: Agents are non-deterministic, multi-hop delegate to sub-agents, and run continuously — static creds and one-time grants can’t hold. This is the open problem.
 
 ---
-Source: https://iam.vjsonline.org/journey
+Source: https://iam.lemduc.com/journey

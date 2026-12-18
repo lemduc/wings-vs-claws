@@ -39,4 +39,4 @@ $ grpcurl -unix /run/spire/agent.sock \
    - Answer: Zero Trust for machines — Attested, rotating identity — Zero Trust applied to workloads.
 
 ---
-Source: https://iam.vjsonline.org/learn/workload-identity · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/workload-identity · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

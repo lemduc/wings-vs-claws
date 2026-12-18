@@ -57,4 +57,4 @@ if store.is_revoked(claims["jti"]):
    - Answer: They also need the private key it is bound to — Sender-constrained tokens require proof of possession on every request, so holding the token is not enough.
 
 ---
-Source: https://iam.vjsonline.org/learn/sessions-tokens · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/sessions-tokens · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

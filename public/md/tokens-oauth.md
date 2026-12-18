@@ -47,4 +47,4 @@ POST /oauth/token
    - Answer: Anyone who holds one can use it — Bearer = whoever holds it; long life = big blast radius.
 
 ---
-Source: https://iam.vjsonline.org/learn/tokens-oauth · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/tokens-oauth · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
