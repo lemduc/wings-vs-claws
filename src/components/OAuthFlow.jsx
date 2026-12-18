@@ -119,7 +119,7 @@ function LiveLab() {
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ code_challenge: challenge, code_challenge_method: 'S256', scope: 'demo:read' }),
       })
-      if (!authz.ok) throw new Error(`authorize failed (${authz.status}) — the live endpoints run on the deployed site (iam.vjsonline.org), not the local dev server`)
+      if (!authz.ok) throw new Error(`authorize failed (${authz.status}) — the live endpoints run on the deployed site (iam.lemduc.com), not the local dev server`)
       const { code } = await authz.json()
       add('recv', `← authorization code       ${code.slice(0, 28)}…`)
 

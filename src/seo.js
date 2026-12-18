@@ -14,10 +14,10 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
 
 export const SITE = {
   name: 'Wings vs Claws',
-  baseUrl: 'https://iam.vjsonline.org',
+  baseUrl: 'https://iam.lemduc.com',
   defaultDescription:
     'Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.',
-  ogImage: 'https://iam.vjsonline.org/og.svg',
+  ogImage: 'https://iam.lemduc.com/og.svg',
   lastUpdated: `${MONTHS[Number(m) - 1]} ${y}`,
   version: LATEST.version,
 }

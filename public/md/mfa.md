@@ -28,4 +28,4 @@ An agent can’t tap a phone or scan a face. Machine identity leans on cryptogra
    - Answer: A human-in-the-loop approval — A fresh human approval before a dangerous action.
 
 ---
-Source: https://iam.vjsonline.org/learn/mfa · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/mfa · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

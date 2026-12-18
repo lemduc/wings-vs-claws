@@ -2,6 +2,9 @@
 // a tiny DEMO authorization server for the live PKCE lab (/api/oauth/*).
 // SPA fallback + prerendered per-route HTML are handled by the assets binding.
 import { ROUTES } from './generated/routes.js'
+
+const CANONICAL_HOST = 'iam.lemduc.com'
+const LEGACY_HOST = 'iam.vjsonline.org'
 const CSP_BASE =
   "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; " +
   "script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; " +
@@ -71,7 +74,7 @@ async function handleOAuth(request, path) {
     const now = Math.floor(Date.now() / 1000)
     const header = b64url(new TextEncoder().encode(JSON.stringify({ alg: 'none', typ: 'JWT' })))
     const claims = b64url(new TextEncoder().encode(JSON.stringify({
-      iss: 'https://iam.vjsonline.org/api/oauth',
+      iss: 'https://iam.lemduc.com/api/oauth',
       sub: 'user:demo',
       act: { sub: 'agent:demo' },        // the on-behalf-of chain from the lessons
       scope: payload.s,
@@ -103,7 +106,14 @@ function isUnknownRoute(path, res) {
 // ---------- main fetch -------------------------------------------------------
 export default {
   async fetch(request, env) {
-    const path = new URL(request.url).pathname
+    const url = new URL(request.url)
+    const path = url.pathname
+
+    // The site moved from iam.vjsonline.org to iam.lemduc.com (Dec 2026).
+    // Permanently redirect old links, keeping path and query.
+    if (url.hostname === LEGACY_HOST && (request.method === 'GET' || request.method === 'HEAD')) {
+      return Response.redirect(`https://${CANONICAL_HOST}${path}${url.search}`, 301)
+    }
 
     if (path.startsWith('/api/oauth/')) {
       const res = await handleOAuth(request, path)

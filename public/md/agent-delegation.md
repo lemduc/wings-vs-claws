@@ -43,4 +43,4 @@ This is the agentic frontier. Hermes scopes sub-agents via cross-session isolati
    - Answer: The accountability chain — Untracked delegation fractures accountability.
 
 ---
-Source: https://iam.vjsonline.org/learn/agent-delegation · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/agent-delegation · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

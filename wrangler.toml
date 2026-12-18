@@ -5,9 +5,11 @@ name = "wings-vs-claws"
 main = "worker.js"
 compatibility_date = "2024-11-01"
 
-# Attach the custom domain (requires the vjsonline.org zone in this account).
+# Custom domains (both zones are in this account). iam.lemduc.com is canonical;
+# iam.vjsonline.org stays attached only so worker.js can 301 old links to it.
 # NOTE: top-level keys must precede the [assets] table in TOML.
 routes = [
+  { pattern = "iam.lemduc.com", custom_domain = true },
   { pattern = "iam.vjsonline.org", custom_domain = true },
 ]
 

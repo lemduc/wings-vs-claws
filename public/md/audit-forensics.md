@@ -36,4 +36,4 @@ An agent multiplies events — one human instruction becomes hundreds of tool ca
    - Answer: Detection capability can sit behind a licence tier — The victim detected it through a mailbox-access log that required a premium tier; others could not have seen the same activity.
 
 ---
-Source: https://iam.vjsonline.org/learn/audit-forensics · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/audit-forensics · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

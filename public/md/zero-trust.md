@@ -28,4 +28,4 @@ An autonomous agent is the purest Zero Trust subject: no fixed location, always 
    - Answer: Identity — Identity becomes the control plane.
 
 ---
-Source: https://iam.vjsonline.org/learn/zero-trust · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/zero-trust · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

@@ -2,39 +2,39 @@
 <rss version="2.0">
   <channel>
     <title>Wings vs Claws — changelog</title>
-    <link>https://iam.vjsonline.org/changelog</link>
+    <link>https://iam.lemduc.com/changelog</link>
     <description>Learn IAM — from directories to agents. An interactive, source-grounded guide to identity &amp; access management for the AI-agent era.</description>
     <item>
       <title>v0.5 — Fact-check, identity proofing, and a hardening pass</title>
-      <link>https://iam.vjsonline.org/changelog</link>
+      <link>https://iam.lemduc.com/changelog</link>
       <guid isPermaLink="false">wvc-v0.5</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Hermes now documents an eight-layer model, not seven — file write safety (protected-path denylist plus an optional write root) joins as layer 3, and the diagrams, the game and the threat mapping follow it.&lt;/li&gt;&lt;li&gt;OpenClaw rated ✓ on SSRF / egress protection (was ◐): the SSRF policy is strict by default across the browser and web-fetch tools, independent of whether the sandbox is enabled.&lt;/li&gt;&lt;li&gt;Corrections: the approval timeout is 300s, not 60s, and smart (LLM-scored) is the default approval mode, not manual. OpenClaw sandboxes are hardened by default when enabled (capDrop ALL, no-new-privileges, readOnlyRoot, non-root user, network "none").&lt;/li&gt;&lt;li&gt;Two new foundation lessons: sessions, tokens &amp; revocation (revocation latency, sender-constrained tokens via DPoP/mTLS, and validating a token rather than parsing it) and audit, logging &amp; forensics.&lt;/li&gt;&lt;li&gt;New case file — Storm-0558: a forged token signed with a leaked consumer key, found only because the victim held the licence tier that included the mailbox-access log.&lt;/li&gt;&lt;li&gt;New foundation lesson: identity proofing &amp; eKYC — assurance levels (NIST SP 800-63A), document/chip verification, and why injection attacks slip past liveness detection.&lt;/li&gt;&lt;li&gt;Standards radar adds NIST SP 800-63A and ISO/IEC 30107-3; five new glossary terms.&lt;/li&gt;&lt;li&gt;Unknown URLs now return a real 404 page with a 404 status, instead of silently serving the homepage.&lt;/li&gt;&lt;li&gt;Every page has a proper &lt;h1&gt;, matching what the prerendered HTML already served to crawlers.&lt;/li&gt;&lt;li&gt;Security: react-router upgraded past the open-redirect advisory; HSTS added to every response.&lt;/li&gt;&lt;li&gt;Engineering: CI now builds, lints, and runs content-integrity tests on every PR.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>v0.4 — Fact-check refresh</title>
-      <link>https://iam.vjsonline.org/changelog</link>
+      <link>https://iam.lemduc.com/changelog</link>
       <guid isPermaLink="false">wvc-v0.4</guid>
       <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Re-verified every agent claim against live primary docs (July 2026) after a deep fact-check pass.&lt;/li&gt;&lt;li&gt;OpenClaw: credential store corrected to the per-agent SQLite database (plaintext JSON is legacy); license shown as MIT; SecretRef noted as static-credentials-only.&lt;/li&gt;&lt;li&gt;Hermes: added Daytona backend, the 60s fail-closed approval timeout, and dashboard auth (Nous Portal OAuth / self-hosted OIDC / basic; --insecure now a no-op).&lt;/li&gt;&lt;li&gt;Both isolation cells now say sandboxing is opt-in — Hermes defaults to an unisolated local backend, OpenClaw ships with sandbox.mode "off".&lt;/li&gt;&lt;li&gt;Two new real-incident case files: the Vidar infostealer sweep of an OpenClaw state dir (Hudson Rock, Feb 2026) and ClawHub’s exfiltrating #1 skill (Cisco, Jan 2026).&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>v0.3 — Polish, labs &amp; reach</title>
-      <link>https://iam.vjsonline.org/changelog</link>
+      <link>https://iam.lemduc.com/changelog</link>
       <guid isPermaLink="false">wvc-v0.3</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Interactive labs: delegation-chain visualizer and OAuth flow walkthrough.&lt;/li&gt;&lt;li&gt;Inline glossary auto-linking; three new foundation lessons; standards radar.&lt;/li&gt;&lt;li&gt;Route code-splitting, accessibility pass, per-page SEO, sitemap, and OG image.&lt;/li&gt;&lt;li&gt;Community: contribution guide, embeddable playground, this changelog + RSS.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>v0.2 — IAM learning hub</title>
-      <link>https://iam.vjsonline.org/changelog</link>
+      <link>https://iam.lemduc.com/changelog</link>
       <guid isPermaLink="false">wvc-v0.2</guid>
       <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Reorganized into a learning hub: start-here paths, foundation lessons, quizzes, progress tracking.&lt;/li&gt;&lt;li&gt;The journey page (IAM eras as a git-log) and the Rosetta Stone mapping.&lt;/li&gt;&lt;li&gt;Defense-in-Depth mini-game, config-posture playground, ⌘K palette, light/dark theme.&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>v0.1 — Hermes vs OpenClaw</title>
-      <link>https://iam.vjsonline.org/changelog</link>
+      <link>https://iam.lemduc.com/changelog</link>
       <guid isPermaLink="false">wvc-v0.1</guid>
       <pubDate>Sat, 27 Jun 2026 00:00:00 GMT</pubDate>
       <description>&lt;ul&gt;&lt;li&gt;Interactive IAM comparison: access-trace simulator, diff + control matrix, topology diagrams.&lt;/li&gt;&lt;/ul&gt;</description>

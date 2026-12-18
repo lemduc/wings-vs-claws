@@ -24,4 +24,4 @@ An agent authenticates as a non-human identity, but it usually acts on behalf of
    - Answer: Both the agent and the user it acts for — Agents act on-behalf-of a user; both identities matter.
 
 ---
-Source: https://iam.vjsonline.org/learn/authn-vs-authz · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/authn-vs-authz · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

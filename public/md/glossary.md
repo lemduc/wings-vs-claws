@@ -29,4 +29,4 @@
 - **Least privilege** — Grant the smallest access that still works, then widen on confidence — OpenClaw’s stated default posture.
 
 ---
-Source: https://iam.vjsonline.org/glossary
+Source: https://iam.lemduc.com/glossary

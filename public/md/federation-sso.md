@@ -28,4 +28,4 @@ Agents complicate federation: an agent acting for you may need to present both i
    - Answer: Signed assertions/tokens about you — The app trusts the IdP’s signature, not a shared password.
 
 ---
-Source: https://iam.vjsonline.org/learn/federation-sso · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.
+Source: https://iam.lemduc.com/learn/federation-sso · Part of Wings vs Claws — Learn IAM — from directories to agents. An interactive, source-grounded guide to identity & access management for the AI-agent era.

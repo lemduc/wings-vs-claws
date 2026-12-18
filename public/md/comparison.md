@@ -46,4 +46,4 @@
 - OpenClaw: Personal-assistant first: "one trusted operator boundary per gateway." Multi-tenant hostile isolation is explicitly out of scope — mixed-trust setups should use separate gateways, credentials, and OS users.
 
 ---
-Source: https://iam.vjsonline.org/compare · Both cells sourced from each project's security documentation.
+Source: https://iam.lemduc.com/compare · Both cells sourced from each project's security documentation.
